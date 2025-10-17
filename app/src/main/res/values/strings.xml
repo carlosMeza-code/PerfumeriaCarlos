@@ -1,3 +1,63 @@
 <resources>
-    <string name="app_name">PerfumeriaCarlos</string>
+    <string name="app_name">Perfumería Carlos</string>
+
+    <!-- Main menu -->
+    <string name="main_title">Perfumería Carlos</string>
+    <string name="main_description">Descubre cómo se arma una aplicación móvil completa mientras exploras el mundo de los perfumes artesanales.</string>
+    <string name="main_lifecycle_button">Ciclo de vida de una Activity</string>
+    <string name="main_form_button">Personaliza tu fragancia</string>
+    <string name="main_list_button">Catálogo clásico (ListView)</string>
+    <string name="main_fragment_button">Experiencia con Fragment</string>
+    <string name="main_recycler_button">Catálogo moderno (RecyclerView)</string>
+
+    <!-- Lifecycle -->
+    <string name="lifecycle_title">Ciclo de vida de Activity</string>
+    <string name="lifecycle_instructions">Observa cómo cambian los estados a medida que interactúas con la pantalla. Rota el dispositivo o cambia de app para ver el resultado.</string>
+    <string name="lifecycle_state_label">Estados reportados</string>
+    <string name="lifecycle_reset">Limpiar estados</string>
+
+    <!-- Preferences form -->
+    <string name="form_title">Personaliza tu fragancia</string>
+    <string name="form_name_hint">Nombre del cliente</string>
+    <string name="form_email_hint">Correo electrónico</string>
+    <string name="form_notes_hint">Notas adicionales</string>
+    <string name="form_checkbox_newsletter">Deseo recibir novedades y lanzamientos</string>
+    <string name="form_checkbox_samples">Quiero muestras de temporada</string>
+    <string name="form_radio_title">Intensidad preferida</string>
+    <string name="form_radio_fresh">Fresca</string>
+    <string name="form_radio_sweet">Dulce</string>
+    <string name="form_radio_woody">Amaderada</string>
+    <string name="form_submit">Guardar preferencia</string>
+    <string name="form_result_title">Resumen</string>
+    <string name="form_result_placeholder">Completa el formulario y toca el botón para ver aquí tu selección.</string>
+
+    <!-- List / Detail -->
+    <string name="list_title">Colección clásica</string>
+    <string name="list_button">Mostrar sugerencia destacada</string>
+    <string name="list_toast_recommendation">Nuestra fragancia icónica es "Brisa Mediterránea". ¡Pruébala!</string>
+    <string name="detail_title">Detalle de la fragancia</string>
+    <string name="detail_family">Familia olfativa: %1$s</string>
+    <string name="detail_notes">Notas principales: %1$s</string>
+    <string name="detail_price">Precio: %1$s</string>
+
+    <!-- Fragment -->
+    <string name="fragment_host_title">Experiencia guiada</string>
+    <string name="fragment_add">Agregar fragment</string>
+    <string name="fragment_replace">Reemplazar fragment</string>
+    <string name="fragment_remove">Remover fragment</string>
+    <string name="fragment_title">Experiencia interactiva</string>
+    <string name="fragment_description">Este fragment muestra sus estados de ciclo de vida. Observa los mensajes en log y experimenta con los botones.</string>
+    <string name="fragment_button">Quiero una recomendación</string>
+    <string name="fragment_toast">Tu fragancia ideal es una mezcla de cítricos y jazmín.</string>
+    <string name="fragment_snackbar">Te reservamos una muestra exclusiva en tienda.</string>
+
+    <!-- RecyclerView catalog -->
+    <string name="catalog_title">Catálogo moderno</string>
+    <string name="catalog_filter_all">Todos</string>
+    <string name="catalog_filter_feminine">Femeninas</string>
+    <string name="catalog_filter_masculine">Masculinas</string>
+    <string name="catalog_filter_unisex">Unisex</string>
+    <string name="catalog_empty">No hay fragancias para el filtro seleccionado.</string>
+    <string name="catalog_card_price">%1$s • %2$s</string>
+    <string name="catalog_card_notes">Notas: %1$s</string>
 </resources>
