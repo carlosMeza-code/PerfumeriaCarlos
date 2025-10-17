@@ -4,6 +4,7 @@
     <!-- Main menu -->
     <string name="main_title">Perfumería Carlos</string>
     <string name="main_description">Descubre cómo se arma una aplicación móvil completa mientras exploras el mundo de los perfumes artesanales.</string>
+    <string name="main_tagline">Aprende, practica y lanza tu próxima experiencia aromática digital.</string>
     <string name="main_lifecycle_button">Ciclo de vida de una Activity</string>
     <string name="main_form_button">Personaliza tu fragancia</string>
     <string name="main_list_button">Catálogo clásico (ListView)</string>

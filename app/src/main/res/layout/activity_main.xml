@@ -5,79 +5,151 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/brand_background"
     android:padding="24dp"
     tools:context=".MainActivity">
 
-    <TextView
-        android:id="@+id/textTitle"
+    <View
+        android:id="@+id/headerAccent"
         android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:text="@string/main_title"
-        android:textAppearance="@style/TextAppearance.Material3.HeadlineMedium"
+        android:layout_height="240dp"
+        android:layout_marginHorizontal="8dp"
+        android:background="@drawable/background_gradient"
+        android:clipToOutline="true"
+        android:elevation="2dp"
+        android:translationY="-64dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <TextView
-        android:id="@+id/textDescription"
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardContent"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="@string/main_description"
-        android:textAppearance="@style/TextAppearance.Material3.BodyLarge"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/textTitle" />
-
-    <com.google.android.material.button.MaterialButton
-        android:id="@+id/buttonLifecycle"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8dp"
         android:layout_marginTop="32dp"
-        android:text="@string/main_lifecycle_button"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/textDescription" />
-
-    <com.google.android.material.button.MaterialButton
-        android:id="@+id/buttonForm"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="@string/main_form_button"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/buttonLifecycle" />
-
-    <com.google.android.material.button.MaterialButton
-        android:id="@+id/buttonList"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="@string/main_list_button"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/buttonForm" />
-
-    <com.google.android.material.button.MaterialButton
-        android:id="@+id/buttonFragment"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="@string/main_fragment_button"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/buttonList" />
-
-    <com.google.android.material.button.MaterialButton
-        android:id="@+id/buttonCatalog"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="@string/main_recycler_button"
+        android:layout_marginBottom="16dp"
+        app:cardBackgroundColor="@color/brand_surface"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="8dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/buttonFragment" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeColor="@color/brand_primary_container"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/textTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/main_title"
+                android:textColor="@color/brand_on_surface"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.02"
+                android:lineSpacingExtra="6sp" />
+
+            <TextView
+                android:id="@+id/textDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/main_description"
+                android:textColor="@color/brand_on_surface_variant"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4sp" />
+
+            <TextView
+                android:id="@+id/textTagline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/main_tagline"
+                android:textColor="@color/brand_secondary"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.04"
+                tools:ignore="SmallSp" />
+
+            <com.google.android.material.divider.MaterialDivider
+                android:id="@+id/divider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="12dp"
+                app:dividerColor="@color/brand_surface_variant"
+                app:dividerInsetStart="0dp"
+                app:dividerInsetEnd="0dp"
+                app:dividerThickness="1dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonLifecycle"
+                style="@style/Widget.Material3.Button.Filled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/main_lifecycle_button"
+                android:textAllCaps="false"
+                android:textColor="@color/brand_on_primary"
+                app:backgroundTint="@color/brand_primary"
+                app:cornerRadius="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonForm"
+                style="@style/Widget.Material3.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/main_form_button"
+                android:textAllCaps="false"
+                android:textColor="@color/brand_on_secondary"
+                app:backgroundTint="@color/brand_secondary"
+                app:cornerRadius="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonList"
+                style="@style/Widget.Material3.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/main_list_button"
+                android:textAllCaps="false"
+                android:textColor="@color/brand_on_primary_container"
+                app:backgroundTint="@color/brand_primary_container"
+                app:cornerRadius="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonFragment"
+                style="@style/Widget.Material3.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/main_fragment_button"
+                android:textAllCaps="false"
+                android:textColor="@color/brand_on_surface"
+                app:cornerRadius="20dp"
+                app:strokeColor="@color/brand_outline"
+                app:strokeWidth="1dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonCatalog"
+                style="@style/Widget.Material3.Button.FilledTonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/main_recycler_button"
+                android:textAllCaps="false"
+                android:textColor="@color/brand_on_primary_container"
+                app:backgroundTint="@color/brand_surface_variant"
+                app:cornerRadius="20dp"
+                app:iconGravity="textStart" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
