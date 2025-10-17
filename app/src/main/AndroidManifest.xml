@@ -12,6 +12,24 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.PerfumeriaCarlos">
         <activity
+            android:name=".catalog.CatalogActivity"
+            android:exported="false" />
+        <activity
+            android:name=".experience.FragmentHostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".legacy.DetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".legacy.ListViewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".preferences.PreferencesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".lifecycle.LifecycleActivity"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
